@@ -17,7 +17,7 @@ concurrency:
 jobs:
   plugin:
     name: Roundcube ${{ matrix.roundcube }} / PHP ${{ matrix.php }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
@@ -82,7 +82,7 @@ jobs:
 
   plugin-mysql:
     name: Roundcube 1.6.19 / MariaDB
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       mariadb:
         image: mariadb:10.11
@@ -148,7 +148,7 @@ jobs:
 
   postfix-guide:
     name: Postfix guide (postmap + triggers)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       mariadb:
         image: mariadb:10.11
