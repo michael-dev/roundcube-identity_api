@@ -1,0 +1,9 @@
+roundcube-plugin-identity-api (2.3+deb1) unstable; urgency=medium
+
+  * Debian packaging (debian/, dpkg-buildpackage -b -uc -us). The plugin is
+    installed to /usr/share/roundcube/plugins/identity_api with the docroot
+    symlink in /var/lib/roundcube/plugins; the configuration is the conffile
+    /etc/roundcube/plugins/identity_api/config.inc.php (from
+    config.inc.php.dist), as for Debian's own Roundcube plugins.
+
+ -- Michael Braun <michael-dev@fami-braun.de>  Thu, 17 Dec 2026 17:44:58 +0100

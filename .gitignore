@@ -1,2 +1,9 @@
 /config.inc.php
 /dist/
+
+# Debian package build
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars
+/debian/roundcube-plugin-identity-api/

@@ -1,0 +1,15 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+# The Makefile only builds release archives and runs the tests (CI does that):
+# nothing to build or test for the package.
+override_dh_auto_build:
+override_dh_auto_test:
+override_dh_auto_clean:
+
+# config.inc.php.dist becomes the conffile in /etc (debian/links points the plugin dir to it)
+override_dh_install:
+	dh_install
+	install -D -m 0644 config.inc.php.dist \
+	  debian/roundcube-plugin-identity-api/etc/roundcube/plugins/identity_api/config.inc.php

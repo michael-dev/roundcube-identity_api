@@ -5,3 +5,4 @@
 /Makefile export-ignore
 /docs export-ignore
 /tests export-ignore
+/debian export-ignore

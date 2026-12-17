@@ -48,6 +48,11 @@ jobs:
             echo "Tag $TAG does not exist yet, it will be created on $(git rev-parse --short HEAD)"
           fi
           echo "TARGET=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          # the Debian package version (debian/changelog) must be the release version
+          deb=$(sed -n '1s/^[^(]*(\([^)]*\)).*/\1/p' debian/changelog)
+          if [ "$deb" != "${TAG#v}" ]; then
+            echo "::error::debian/changelog is at '$deb', not ${TAG#v}: add an entry with dch -v ${TAG#v} first"; exit 1
+          fi
 
       - uses: shivammathur/setup-php@v2
         with:

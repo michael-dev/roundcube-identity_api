@@ -1,0 +1,22 @@
+Source: roundcube-plugin-identity-api
+Section: mail
+Priority: optional
+Maintainer: Michael Braun <michael-dev@fami-braun.de>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/michael-dev/roundcube-identity_api
+Vcs-Git: https://github.com/michael-dev/roundcube-identity_api.git
+Vcs-Browser: https://github.com/michael-dev/roundcube-identity_api
+
+Package: roundcube-plugin-identity-api
+Architecture: all
+Depends: roundcube-core (>= 1.6), ${misc:Depends}
+Description: Roundcube plugin: per-shop e-mail identities via a REST API
+ Shop address API for Roundcube: a browser extension ("Shop Addresses")
+ creates a separate e-mail identity for every shop through a token-based
+ REST API (/api/identity/v1/...).
+ .
+ The configuration is in /etc/roundcube/plugins/identity_api/config.inc.php.
+ Enable the plugin in $config['plugins'] in /etc/roundcube/config.inc.php.
+ The pretty API URLs need a rewrite rule in the web server, see README.md.
