@@ -1,0 +1,6 @@
+composer.json usr/share/roundcube/plugins/identity_api/
+config.inc.php.dist usr/share/roundcube/plugins/identity_api/
+identity_api.js usr/share/roundcube/plugins/identity_api/
+identity_api.php usr/share/roundcube/plugins/identity_api/
+lib usr/share/roundcube/plugins/identity_api/
+localization usr/share/roundcube/plugins/identity_api/

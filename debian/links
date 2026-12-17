@@ -1,0 +1,2 @@
+usr/share/roundcube/plugins/identity_api var/lib/roundcube/plugins/identity_api
+etc/roundcube/plugins/identity_api/config.inc.php usr/share/roundcube/plugins/identity_api/config.inc.php
